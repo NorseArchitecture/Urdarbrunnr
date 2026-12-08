@@ -9,7 +9,7 @@ namespace Norse.Persistence.EntityFramework.PostgreSQL.Tests;
 
 /// <summary>
 ///     Stored generated columns on temporal tables and the chassis-owned <c>norse_utf8_sha256</c>, against a
-///     real <c>postgres:19rc1</c> server. Identity PoC G6 proved the shape with a hand-written stand-in; this
+///     real <c>postgres:19</c> server. Identity PoC G6 proved the shape with a hand-written stand-in; this
 ///     suite proves the chassis's own generated DDL does the same: a no-op update writes nothing even though
 ///     <c>NEW.&lt;generated&gt;</c> is <c>NULL</c> in the <c>BEFORE</c> trigger, a real update carries the
 ///     materialized value into history from <c>OLD</c>, and the function migrates, is <c>IMMUTABLE</c>, and

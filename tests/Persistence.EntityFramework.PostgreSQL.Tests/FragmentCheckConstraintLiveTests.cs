@@ -9,7 +9,7 @@ using static Norse.Persistence.EntityFramework.PostgreSQL.Tests.FragmentChecks;
 namespace Norse.Persistence.EntityFramework.PostgreSQL.Tests;
 
 /// <summary>
-///     <c>HasFragmentCheckConstraint</c> applied to a real <c>postgres:19rc1</c> server. Schema arrives only through
+///     <c>HasFragmentCheckConstraint</c> applied to a real <c>postgres:19</c> server. Schema arrives only through
 ///     generated migrations — EF's real differ between two built models, then the real generator, executed by EF's
 ///     own migration command executor — and every assertion reads the catalog or the engine's own refusal: the
 ///     constraint is a <c>pg_constraint</c> row of type <c>c</c> on the fragment's relation, and it rejects a

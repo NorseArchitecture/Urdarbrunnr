@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<ItemGroup>
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.*-*" />
-		<PackageReference Include="Microsoft.Extensions.Hosting" Version="11.*-*" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.*" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="11.*" />
 		<PackageReference Include="Testcontainers.PostgreSql" Version="*" />
 		<ProjectReference Include="../../src/Persistence.EntityFramework.Migrations/Persistence.EntityFramework.Migrations.csproj" />
 		<ProjectReference Include="../../src/Persistence.EntityFramework.PostgreSQL/Persistence.EntityFramework.PostgreSQL.csproj" />
